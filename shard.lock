@@ -42,7 +42,7 @@ shards:
 
   tmux_repl:
     git: https://github.com/ch1c0t/tmux-repl.git
-    version: 0.1.0+git.commit.b2ef3ce2de5d70d517ae39b766c5cf303fc7d81c
+    version: 0.1.0+git.commit.ac8db6ac705e844ebda19cadfea4cd3186efa1c5
 
   xephyr_context:
     git: https://github.com/ch1c0t/xephyr.context.git
