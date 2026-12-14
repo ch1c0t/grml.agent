@@ -2,7 +2,7 @@ version: 2.0
 shards:
   amq-protocol:
     git: https://github.com/cloudamqp/amq-protocol.cr.git
-    version: 1.3.2
+    version: 1.4.0
 
   amqp-client:
     git: https://github.com/cloudamqp/amqp-client.cr.git
@@ -42,7 +42,11 @@ shards:
 
   tmux_repl:
     git: https://github.com/ch1c0t/tmux-repl.git
-    version: 0.1.0+git.commit.ac8db6ac705e844ebda19cadfea4cd3186efa1c5
+    version: 0.1.0+git.commit.135dbcbef0bd2331e210ad5e79ed7869bcd17796
+
+  tui:
+    git: https://github.com/ch1c0t/crystal.tui.git
+    version: 0.1.0+git.commit.aabdd642a9c0e91d3902676e242c72c3f0770bcc
 
   xephyr_context:
     git: https://github.com/ch1c0t/xephyr.context.git
